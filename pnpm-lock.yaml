@@ -335,6 +335,15 @@ importers:
 
   packages/types: {}
 
+  web/app:
+    dependencies:
+      '@tailwindcss/vite':
+        specifier: ^4.3.5
+        version: 4.3.5(vite@8.4.6)
+      tailwindcss:
+        specifier: ^4.3.5
+        version: 4.3.5
+
   web/vite-demo:
     dependencies:
       '@tailwindcss/vite':
